@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Variables y archivos sensibles
+.env
+.env.*
+
+# IDEs y editores
+.idea/
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
+
+# Videos y archivos multimedia pesados
+recursos/videos/
+recursos/videos_comprimidos.zip
