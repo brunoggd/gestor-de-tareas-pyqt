@@ -67,3 +67,5 @@ Profundizar los conocimientos de Python mediante el desarrollo de una aplicació
 **Bruno González**
 
 Estudiante de la Tecnicatura Universitaria en Programación.
+
+[GitHub](https://github.com/brunoggd)
